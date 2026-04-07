@@ -1,0 +1,252 @@
+[
+    {
+        "_id": 1,
+        "title": "Lightning in a Mason Jar",
+        "description": "Winnie Ballard's story reaches back fifty years—one of a Southern debutante’s harrowing marriage, of her escape and reinvention, and the galvanizing friendship of three resilient women who overcame their traumas, created a shelter, and found purpose. But there’s more to Winnie’s deliverance and long-held secrets than Bailey Rae imagines",
+        "category": "historical",
+        "trending": true,
+        "coverImage": "book1.jpg",
+        "oldPrice": 29.99,
+        "newPrice": 19.99
+    },
+    {
+        "_id": 2,
+        "title": "Nightshade",
+        "description": "Nightshade launches a brand new character into the Connelly universe, and proves without question that Michael Connelly is “the undisputed master of the modern crime novel” (Real Book Spy).",
+        "category": "crime",
+        "trending": true,
+        "coverImage": "book2.jpg",
+        "oldPrice": 24.99,
+        "newPrice": 14.99
+    },
+    {
+        "_id": 3,
+        "title": "The Missing Half",
+        "description": "Nic wants nothing more than to move on from her sister's disappearance and the state it's left her in. But then one day, Jules's sister, Jenna Connor, walks into Nic's life and offers her something she hasn't felt in a long time: hope. What follows is a gripping tale of two sisters who will do anything to find their missing halves, even if it means destroying everything they've ever known.",
+        "category": "fiction",
+        "trending": true,
+        "coverImage": "book3.jpg",
+        "oldPrice": 39.99,
+        "newPrice": 29.99
+    },
+    {
+        "_id": 4,
+        "title": "Profit First",
+        "description": "Michalowicz shows that by taking profit first and apportioning only what remains for expenses, entrepreneurs will transform their businesses from cash-eating monsters to profitable cash cows.",
+        "category": "business",
+        "trending": true,
+        "coverImage": "book4.jpg",
+        "oldPrice": 49.99,
+        "newPrice": 39.99
+    },
+    {
+        "_id": 5,
+        "title": "Main Street Millionaire",
+        "description": "you'll see practical strategies and step by step processes to acquire cash flow and freedom. You'll meet humans just like you who have changed their life through ownership.",
+        "category": "business",
+        "trending": true,
+        "coverImage": "book5.jpg",
+        "oldPrice": 59.99,
+        "newPrice": 49.99
+    },
+    {
+        "_id": 6,
+        "title": "Lean Learning: How to Achieve More by Learning Less",
+        "description": "This book teaches you how to identify what’s essential for your growth and eliminate all the distractions that tend to bog you down.",
+        "category": "business",
+        "trending": true,
+        "coverImage": "book6.jpg",
+        "oldPrice": 49.99,
+        "newPrice": 29.99
+    },
+    {
+        "_id": 7,
+        "title": "Freedom Through Systems",
+        "description": "Freedom Through Systems present a unique approach to Building Business Freedom that empowers you to create a Self-Managing Business. This is not just a dream—it's your pathway to achieving more while working less. By applying these proven strategies, you can step away from daily operations, allowing your business to thrive on its own. Now is the time to act; don't let your dreams of freedom remain just dreams.",
+        "category": "business",
+        "trending": true,
+        "coverImage": "book7.jpg",
+        "oldPrice": 15.99,
+        "newPrice": 9.99
+    },
+    {
+        "_id": 8,
+        "title": "The E-Myth Revisited",
+        "description": "Gerber draws the vital, often overlooked distinction between working on your business and working in your business. After you have listened to The E-Myth Revisited, you will truly be able to grow your business in a predictable and productive way",
+        "category": "business",
+        "trending": false,
+        "coverImage": "book8.jpg",
+        "oldPrice": 30.00,
+        "newPrice": 19.99
+    },
+    {
+        "_id": 9,
+        "title": "The Murderbot Diaries",
+        "description": "A murderous android discovers itself in All Systems Red, a tense science fiction adventure by Martha Wells that interrogates the roots of consciousness through Artificial Intelligence.",
+        "category": "fiction",
+        "trending": true,
+        "coverImage": "book9.jpg",
+        "oldPrice": 29.99,
+        "newPrice": 36.99
+    },
+    {
+        "_id": 10,
+        "title": "Dungeon Crawler Carl",
+        "description": "The buildings and all the people inside have all been atomized and transformed into the dungeon: an 18-level labyrinth filled with traps, monsters, and loot. A dungeon so enormous, it circles the entire globe. Only a few dare  venture inside. But once you're in, you can't get out. And what's worse, each level has a time limit. You have but days to find a staircase to the next level down, or it's game over. In this game, it's not about your strength or your dexterity. It's a",
+        "category": "fiction",
+        "trending": true,
+        "coverImage": "book10.jpg",
+        "oldPrice": 19.99,
+        "newPrice": 9.99
+    },
+    {
+        "_id": 11,
+        "title": "The Moon Is a Harsh Mistress",
+        "description": "Widely acknowledged as one of Robert A. Heinlein's greatest works, The Moon Is a Harsh Mistress rose from the golden age of science fiction to become an undisputed classic—and a touchstone for the philosophy of personal responsibility and political freedom. A revolution on a lunar penal colony—aided by a self-aware supercomputer—provides the framework for a story of a diverse group of men and women grappling with the ever-changing definitions of humanity, technology, and free will—themes that resonate just as strongly today as they did when the novel was first published",
+        "category": "fiction",
+        "trending": true,
+        "coverImage": "book11.jpg",
+        "oldPrice": 29.99,
+        "newPrice": 19.99
+    },
+    {
+        "_id": 12,
+        "title": "Ready Player One",
+        "description": " world at stake. A quest for the ultimate prize. Are you ready? In the year 2045 reality is an ugly place. The only time Wade Watts really feels alive is when he's jacked into the OASIS a vast virtual world where most of humanity spends their days. When the eccentric creator of the OASIS dies he leaves behind a series of fiendish puzzles based on his obsession with the pop culture of decades past. Whoever is first to solve them will inherit his vast fortune—and control of the OASIS itself. Then Wade cracks the first clue. Suddenly he’s beset by rivals who'll kill to take this prize. The race is on—and the only way to survive is to win.",
+        "category": "fiction",
+        "trending": false,
+        "coverImage": "book12.jpg",
+        "oldPrice": 15.99,
+        "newPrice": 9.99
+    },
+    {
+        "_id": 13,
+        "title": "Ready Player Two",
+        "description": "Days after winning OASIS founder James Halliday's contest, Wade Watts makes a discovery that changes everything.Hidden within Halliday's vaults  waiting for his heir to find lies a technological advancement that will once again change the world and make the OASIS a thousand times more wondrous—and addictive—than even Wade dreamed possible. With it comes a new riddle and a new quest—a last Easter egg from Halliday hinting at a mysterious prize.Ready Player Two takes us on another imaginative, fun, action-packed adventure through his beloved virtual universe, and jolts us thrillingly into the future once again",
+        "category": "fiction",
+        "trending": false,
+        "coverImage": "book13.jpg",
+        "oldPrice": 39.99,
+        "newPrice": 29.99
+    },
+    {
+        "_id": 14,
+        "title": "When the Stones Speak",
+        "description": "Since the founding of Israel in 1948, the Jewish people have faced nine wars against multiple enemies. Yet, beyond the physical conflicts, a deeper ideological battle has been waged against Israel and the Jewish people. This war, crafted by certain Arab leaders and echoed by international organizations like the United Nations, seeks to erase the Jewish people’s ancestral ties to the land, casting them as outsiders, imposters, and “settlers.”",
+        "category": "historical",
+        "trending": false,
+        "coverImage": "book14.jpg",
+        "oldPrice": 39.99,
+        "newPrice": 29.99
+    },
+    {
+        "_id": 15,
+        "title": "The Gunfighters",
+        "description": "The “Wild West” gunfighter is such a stock figure in our popular culture that some dismiss it all as a corny myth, more a product of dime novels and B movies than a genuinely important American history. In fact, as Bryan Burrough shows us in his dazzling and fast-paced new book, there’s much more below the surface. For three decades at the end of the 1800s, a big swath of the American West was a crucible of change, with the highest murder rate per capita in American history. The reasons behind this boil down to one word: Texas.",
+        "category": "historical",
+        "trending": false,
+        "coverImage": "book15.jpg",
+        "oldPrice": 39.99,
+        "newPrice": 29.99
+    },
+    {
+        "_id": 16,
+        "title": "Everyone Who Is Gone Is Here",
+        "description": "Everyone Who Is Gone Is Here tells the epic story of the people whose lives ebb and flow across the border, delving into the heart of American life itself. This vital and remarkable story has shaped the nation’s turbulent politics and culture in countless ways—and will almost certainly determine its future.",
+        "category": "historical",
+        "trending": true,
+        "coverImage": "book16.jpg",
+        "oldPrice": 27.99,
+        "newPrice": 18.99
+    },
+    {
+        "_id": 17,
+        "title": "Bad Company",
+        "description": "Private equity runs our country, yet few Americans have any idea how ingrained it is in their lives. Private equity controls our hospitals, daycare centers, supermarket chains, voting machine manufacturers, local newspapers, nursing home operators, fertility clinics, and prisons. The industry even manages highways, municipal water systems, fire departments, emergency medical services, and owns a growing swath of commercial and residential real estate.",
+        "category": "business",
+        "trending": true,
+        "coverImage": "book17.jpg",
+        "oldPrice": 39.99,
+        "newPrice": 29.99
+    },
+    {
+        "_id": 18,
+        "title": "Always You and Me",
+        "description": "On the eve of her wedding to Adam, Lily's best friend Josh unexpectedly walked out of her life, and she hasn't seen him since. Lily and Adam are blissfully happy, until he falls ill. As she cares for him in his final hours, Adam asks her to make a mysterious promise: to find Josh—and forgive them both.",
+        "category": "fiction",
+        "trending": false,
+        "coverImage": "book18.jpg",
+        "oldPrice": 19.99,
+        "newPrice": 9.99
+    },
+    {
+        "_id": 19,
+        "title": "Why a Daughter Needs a Dad ",
+        "description": "This new picture book for kids ages 3-7 and beyond is a touching story showing all the ways a father will help his daughter grow. This is the gift for every girl dad and little girl to celebrate their special bond! Featuring charming animal illustrations and heartwarming rhymes about the moments fathers and daughters share, Why a Daughter Needs a Dad is the perfect story to connect father and child together.",
+        "category": "kids",
+        "trending": true,
+        "coverImage": "book19.jpg",
+        "oldPrice": 26.99,
+        "newPrice": 21.99
+    },
+    {
+        "_id": 20,
+        "title": "Why a Son Needs a Dad",
+        "description": "A boy's first hero is his dad. A touching picture book for ages 3-7 and beyond showcasing all the ways a father will help his child grow, this is the gift for every dad and little boy to celebrate their special bond. Featuring charming animal illustrations and heartwarming rhymes about the loving moments fathers and sons share, Why a Son Needs a Dad is the perfect story to connect father and son together.",
+        "category": "kids",
+        "trending": false,
+        "coverImage": "book20.jpg",
+        "oldPrice": 22.99,
+        "newPrice": 12.99
+    },
+    {
+        "_id": 21,
+        "title": "What to Do with Your Whirly, Swirly Thoughts",
+        "description": "As a mother of four and bestselling author of Get Out of Your Head, Jennie Allen knows what it's like to swirl in a spiral of thoughts, but she also knows we don't have to stay stuck in toxic thinking patterns—and she wants to pass on this liberating truth to the next generation.",
+        "category": "kids",
+        "trending": false,
+        "coverImage": "book21.jpg",
+        "oldPrice": 39.99,
+        "newPrice": 29.99
+    },
+    {
+        "_id": 22,
+        "title": "Disney Lilo & Stitch Where's Stitch?",
+        "description": "Search for Stitch among busy scenes as he sets out on a cosmic adventure to build a machine that makes perfect ocean waves. Then turn to the end of the book for even more Look and Find challenges! Look and Find play encourages focus, exploration, and fun!",
+        "category": "kids",
+        "trending": false,
+        "coverImage": "book22.jpg",
+        "oldPrice": 24.99,
+        "newPrice": 19.99
+    },
+    {
+        "_id": 23,
+        "title": "How to Catch a Unicorn",
+        "description": "From the New York Times and USA Today bestselling How to Catch series comes a dazzling new adventure! Filled with zany traps, STEAM concepts, silly rhymes, and lots of rainbow unicorn fun, parents, educators, and young readers alike will delight in this colorful story as the How to Catch Kids are off in the zoo to catch this fantastical beast. Perfect for children ages 4-10, this is the ultimate unicorn gift of the year, great for birthdays, bedtime, or any occasion!",
+        "category": "kids",
+        "trending": false,
+        "coverImage": "book23.jpg",
+        "oldPrice": 18.99,
+        "newPrice": 12.99
+    },
+    {
+        "_id": 24,
+        "title": "Snowbie: The First Snowman",
+        "description": "One upon a time, the world had never seen a snowman! Here's the story of the very first one! Did you know that, once upon a time, nobody had ever seen or even heard of a snowman? Kids will love this beautifully illustrated instant classic storybook about the very first one.",
+        "category": "kids",
+        "trending": false,
+        "coverImage": "book24.jpg",
+        "oldPrice": 35.99,
+        "newPrice": 27.9
+    },
+    {
+        "_id": 25,
+        "title": "Wish",
+        "description": "Eleven-year-old Charlie Reese has been making the same secret wish every day since fourth grade. She even has a list of all the ways there are to make the wish, such as cutting off the pointed end of a slice of pie and wishing on it as she takes the last bite. But when she is sent to the Blue Ridge Mountains of North Carolina to live with family she barely knows, it seems unlikely that her wish will ever come true. That is until she meets Wishbone, a skinny stray dog who captures her heart, and Howard, a neighbor boy who proves surprising in lots of ways. Suddenly Charlie is in serious danger of discovering that what she thought she wanted may not be what she needs at all",
+        "category": "kids",
+        "trending": false,
+        "coverImage": "book25.jpg",
+        "oldPrice": 24.99,
+        "newPrice": 14.99
+    }
+]
